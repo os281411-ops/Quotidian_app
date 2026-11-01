@@ -16,3 +16,10 @@ DerivedData/
 # Swift Package Manager
 .build/
 .swiftpm/
+
+# Secrets and private lists: never commit these
+*.p8
+*.p8 *
+AuthKey_*
+backend/supabase/blocked_terms.csv
+Marketing/.Rhistory

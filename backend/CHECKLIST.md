@@ -116,6 +116,7 @@ Clubs are chat rooms (the `messages` table replaced posts/comments/reactions). T
 - [x] **T9. Report button cut off on member profiles**: tighter layout and a slightly taller sheet.
 - [x] **T10. Bookshop links on searched books gave 404s**: Open Library's first ISBN is often an edition Bookshop.org doesn't stock. New books now pick an edition Bookshop has a page for, and every Bookshop button checks first and falls back to a search for the title if the page is missing.
 - [x] **T11. Tap anywhere to close the keyboard**, on every screen (taps on text boxes, and just above the keyboard where chat's message box is, are ignored).
+- [x] **T12. App Review 2.1 rejection: reviewer couldn't find the subscriptions** (their test account already had Premium, which hid the Premium card). The Premium card in Profile is now always shown ("Active" for subscribers), and the paywall shows "You have Quotidian Premium" with Manage Subscription.
 - [x] **A16. Bookclub tour**: a private, scripted chat in My Clubs that explains messages, passages, books, spoilers, Now Reading, unread badges, long-press options and, last, the Quote of the Day button. Type "next" to move on; progress is saved on the phone.
 - [x] **A17. Bookshelf tab**: scan a book's barcode (camera) or search to add it; covers four to a row; tap to flip (title, author, year), tap again for the full page (big cover, description, ISBN, Bookshop.org link, remove). Private, saved on the phone, free for everyone. *(Test scanning on a real iPhone; the Simulator has no camera.)*
 

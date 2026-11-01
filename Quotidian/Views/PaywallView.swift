@@ -8,6 +8,7 @@ struct PaywallView: View {
 
     @State private var selectedProductID: String?
     @State private var isPurchasing = false
+    @State private var showManageSubscription = false
 
     private var monthly: Product? {
         subscriptions.products.first { $0.id == SubscriptionManager.monthlyID }
@@ -41,6 +42,10 @@ struct PaywallView: View {
                 ScrollView {
                     VStack(spacing: 28) {
                         header
+
+                        if subscriptions.isSubscribed {
+                            subscribedBanner
+                        }
 
                         featureList
 
@@ -243,7 +248,7 @@ struct PaywallView: View {
                 if isPurchasing {
                     ProgressView().tint(Theme.background)
                 } else {
-                    Text("Subscribe")
+                    Text(subscriptions.isSubscribed ? "Switch Plan" : "Subscribe")
                         .font(.subheadline.weight(.bold))
                         .trackedCaps(1.5)
                 }
@@ -255,6 +260,31 @@ struct PaywallView: View {
         }
         .disabled(selectedProduct == nil || isPurchasing)
         .opacity(selectedProduct == nil ? 0.5 : 1)
+    }
+
+    /// Shown when the paywall is opened by someone who already has Premium.
+    private var subscribedBanner: some View {
+        VStack(spacing: 10) {
+            Label("You have Quotidian Premium", systemImage: "checkmark.seal.fill")
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(Theme.accent)
+            Button {
+                showManageSubscription = true
+            } label: {
+                Text("Manage Subscription")
+                    .font(.caption.weight(.bold))
+                    .trackedCaps(1.2)
+                    .padding(.horizontal, 20)
+                    .padding(.vertical, 10)
+                    .background(Capsule().stroke(Theme.accent, lineWidth: 1.5))
+                    .foregroundStyle(Theme.accent)
+            }
+            .buttonStyle(.plain)
+        }
+        .frame(maxWidth: .infinity)
+        .padding(16)
+        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Theme.surface))
+        .manageSubscriptionsSheet(isPresented: $showManageSubscription)
     }
 
     private var restoreButton: some View {

@@ -56,9 +56,9 @@ struct ProfileView: View {
 
                     reminderCard
 
-                    if !subscriptions.isSubscribed {
-                        upgradeCard
-                    }
+                    // Always shown, so subscribers (and App Review) can still
+                    // find the plans and manage their subscription.
+                    upgradeCard
 
                     HelpCard()
 
@@ -287,10 +287,23 @@ struct ProfileView: View {
         } label: {
             HStack {
                 VStack(alignment: .leading, spacing: 3) {
-                    Text("Quotidian Premium")
-                        .font(Theme.Font.serif(17, weight: .semibold))
-                        .foregroundStyle(Theme.textPrimary)
-                    Text("Book clubs, unlimited saves, and more")
+                    HStack(spacing: 8) {
+                        Text("Quotidian Premium")
+                            .font(Theme.Font.serif(17, weight: .semibold))
+                            .foregroundStyle(Theme.textPrimary)
+                        if subscriptions.isSubscribed {
+                            Text("Active")
+                                .font(.caption2.weight(.bold))
+                                .trackedCaps(0.8)
+                                .foregroundStyle(Theme.background)
+                                .padding(.horizontal, 7)
+                                .padding(.vertical, 2)
+                                .background(Capsule().fill(Theme.accent))
+                        }
+                    }
+                    Text(subscriptions.isSubscribed
+                         ? "See your plan or manage your subscription"
+                         : "Book clubs, unlimited saves, and more")
                         .font(.caption2)
                         .foregroundStyle(Theme.textSecondary)
                 }
