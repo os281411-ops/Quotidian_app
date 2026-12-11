@@ -1438,5 +1438,1814 @@
     "year": "",
     "about": "",
     "isbn13": null
+  },
+  {
+    "id": "obama-light-we-carry",
+    "text": "Going high is about learning to keep the poison out and the power in.",
+    "author": "Michelle Obama",
+    "book": "The Light We Carry",
+    "year": "2022",
+    "about": "The former First Lady shares the habits and tools she relies on to stay hopeful and grounded through change, uncertainty and fear.",
+    "isbn13": "9780593237465"
+  },
+  {
+    "id": "mccarthy-the-road",
+    "text": "You have to carry the fire.",
+    "author": "Cormac McCarthy",
+    "book": "The Road",
+    "year": "2006",
+    "about": "A father and his young son walk south through a burned and ruined America, holding on to each other and to their goodness.",
+    "isbn13": "9780307387899"
+  },
+  {
+    "id": "brown-braving-the-wilderness",
+    "text": "True belonging doesn't require you to change who you are; it requires you to be who you are.",
+    "author": "Brené Brown",
+    "book": "Braving the Wilderness",
+    "year": "2017",
+    "about": "Brown explores true belonging and the courage it takes to stand alone in an increasingly divided world.",
+    "isbn13": "9780812985818"
+  },
+  {
+    "id": "albom-tuesdays-with-morrie",
+    "text": "Death ends a life, not a relationship.",
+    "author": "Mitch Albom",
+    "book": "Tuesdays with Morrie",
+    "year": "1997",
+    "about": "Sportswriter Mitch Albom reconnects with his dying college professor and records their weekly conversations about love, work, ageing and what matters most.",
+    "isbn13": "9780767905923"
+  },
+  {
+    "id": "greene-mastery-skills",
+    "text": "The future belongs to those who learn more skills and combine them in creative ways.",
+    "author": "Robert Greene",
+    "book": "Mastery",
+    "year": "2012",
+    "about": "Greene's study of how masters across history learned their crafts.",
+    "isbn13": "9780143124177"
+  },
+  {
+    "id": "housel-psychology-of-money",
+    "text": "Wealth is what you don't see.",
+    "author": "Morgan Housel",
+    "book": "The Psychology of Money",
+    "year": "2020",
+    "about": "Through short stories about greed, luck and patience, Housel argues that doing well with money depends far more on behaviour than on intelligence.",
+    "isbn13": "9780857197689"
+  },
+  {
+    "id": "standalone-nora-ephron-heroine",
+    "text": "Above all, be the heroine of your life, not the victim.",
+    "author": "Nora Ephron",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "garmus-lessons-in-chemistry",
+    "text": "Courage is the root of change—and change is what we're chemically designed to do.",
+    "author": "Bonnie Garmus",
+    "book": "Lessons in Chemistry",
+    "year": "2022",
+    "about": "Chemist Elizabeth Zott, pushed out of her lab in the 1960s, ends up hosting a TV cooking show and uses it to teach a nation of women to think for themselves.",
+    "isbn13": "9780385547345"
+  },
+  {
+    "id": "zafon-shadow-mirrors",
+    "text": "Books are mirrors: you only see in them what you already have inside you.",
+    "author": "Carlos Ruiz Zafón",
+    "book": "The Shadow of the Wind",
+    "year": "2001",
+    "about": "From Zafón's Barcelona mystery about the Cemetery of Forgotten Books.",
+    "isbn13": "9780143034902"
+  },
+  {
+    "id": "murakami-kafka-on-the-shore",
+    "text": "When you come out of the storm you won't be the same person who walked in.",
+    "author": "Haruki Murakami",
+    "book": "Kafka on the Shore",
+    "year": "2002",
+    "about": "A teenage runaway and an old man who can talk to cats move along strange, converging paths in Murakami's dreamlike novel about fate and the self.",
+    "isbn13": "9781400079278"
+  },
+  {
+    "id": "knight-shoe-dog",
+    "text": "When you see only problems, you're not seeing clearly.",
+    "author": "Phil Knight",
+    "book": "Shoe Dog",
+    "year": "2016",
+    "about": "Nike's founder tells the story of the company's scrappy early years, from selling imported running shoes out of his car to building a global brand.",
+    "isbn13": "9781501135910"
+  },
+  {
+    "id": "lowry-the-giver",
+    "text": "It's the choosing that's important, isn't it?",
+    "author": "Lois Lowry",
+    "book": "The Giver",
+    "year": "1993",
+    "about": "In a seemingly perfect community without pain or choice, twelve-year-old Jonas is selected to receive the memories of the past, and begins to see what has been lost.",
+    "isbn13": "9780544336261"
+  },
+  {
+    "id": "sanderson-mistborn",
+    "text": "Our belief is often strongest when it should be weakest. That is the nature of hope.",
+    "author": "Brandon Sanderson",
+    "book": "Mistborn: The Final Empire",
+    "year": "2006",
+    "about": "In a world of ash and mist ruled by an immortal tyrant, a street thief discovers rare powers and joins a crew planning the ultimate heist: overthrowing an empire.",
+    "isbn13": "9780765377135"
+  },
+  {
+    "id": "yousafzai-malala-voices",
+    "text": "We realize the importance of our voices only when we are silenced.",
+    "author": "Malala Yousafzai",
+    "book": "I Am Malala",
+    "year": "2013",
+    "about": "From the memoir of the youngest-ever Nobel Peace Prize laureate.",
+    "isbn13": "9780316322423"
+  },
+  {
+    "id": "standalone-malala-one-pen",
+    "text": "One child, one teacher, one book, one pen can change the world.",
+    "author": "Malala Yousafzai",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "doyle-untamed",
+    "text": "Everything I needed to know next was inside the discomfort of now.",
+    "author": "Glennon Doyle",
+    "book": "Untamed",
+    "year": "2020",
+    "about": "Doyle's memoir and manifesto urges readers to stop living to please others and to trust the voice within.",
+    "isbn13": "9781984801258"
+  },
+  {
+    "id": "kondo-tidying-up",
+    "text": "Keep only those things that speak to your heart.",
+    "author": "Marie Kondo",
+    "book": "The Life-Changing Magic of Tidying Up",
+    "year": "2014",
+    "about": "Kondo's bestselling guide to decluttering asks a single question of everything you own: does it spark joy?",
+    "isbn13": "9781607747307"
+  },
+  {
+    "id": "weir-project-hail-mary",
+    "text": "Human beings have a remarkable ability to accept the abnormal and make it normal.",
+    "author": "Andy Weir",
+    "book": "Project Hail Mary",
+    "year": "2021",
+    "about": "A science teacher wakes up alone on a spaceship with no memory, and gradually realises he is humanity's last hope.",
+    "isbn13": "9780593135204"
+  },
+  {
+    "id": "rooney-normal-people",
+    "text": "Life offers up these moments of joy despite everything.",
+    "author": "Sally Rooney",
+    "book": "Normal People",
+    "year": "2018",
+    "about": "Connell and Marianne circle each other through school and university in Ireland, in a precise and tender story of first love and class.",
+    "isbn13": "9781984822185"
+  },
+  {
+    "id": "duhigg-habit-champions",
+    "text": "Champions don't do extraordinary things. They do ordinary things, but they do them without thinking.",
+    "author": "Charles Duhigg",
+    "book": "The Power of Habit",
+    "year": "2012",
+    "about": "Coach Tony Dungy's philosophy, as told in Duhigg's book on habits.",
+    "isbn13": "9780812981605"
+  },
+  {
+    "id": "kleon-show-your-work",
+    "text": "You don't really find an audience for your work; they find you.",
+    "author": "Austin Kleon",
+    "book": "Show Your Work!",
+    "year": "2014",
+    "about": "A short, practical guide to sharing your creative process openly so the right people can find you.",
+    "isbn13": "9780761178972"
+  },
+  {
+    "id": "saint-exupery-little-prince",
+    "text": "What is essential is invisible to the eye.",
+    "author": "Antoine de Saint-Exupéry",
+    "book": "The Little Prince",
+    "year": "1943",
+    "about": "A pilot stranded in the Sahara meets a small traveller from another planet, whose stories about a rose, a fox and grown-ups say a great deal about love and loss.",
+    "isbn13": "9780156012195"
+  },
+  {
+    "id": "standalone-obama-change",
+    "text": "Change will not come if we wait for some other person or some other time.",
+    "author": "Barack Obama",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "brown-gifts-story",
+    "text": "Owning our story and loving ourselves through that process is the bravest thing we'll ever do.",
+    "author": "Brené Brown",
+    "book": "The Gifts of Imperfection",
+    "year": "2010",
+    "about": "Brown's guide to wholehearted living.",
+    "isbn13": "9781592858491"
+  },
+  {
+    "id": "housel-money-show",
+    "text": "Spending money to show people how much money you have is the fastest way to have less money.",
+    "author": "Morgan Housel",
+    "book": "The Psychology of Money",
+    "year": "2020",
+    "about": "From Housel's short stories about how people think about money.",
+    "isbn13": "9780857197689"
+  },
+  {
+    "id": "singer-untethered-soul",
+    "text": "Do not let anything that happens in life be important enough that you're willing to close your heart over it.",
+    "author": "Michael A. Singer",
+    "book": "The Untethered Soul",
+    "year": "2007",
+    "about": "Singer explores consciousness and the inner voice, and how to free yourself from the habitual thoughts and emotions that limit you.",
+    "isbn13": "9781572245372"
+  },
+  {
+    "id": "green-fault-in-our-stars-infinities",
+    "text": "Some infinities are bigger than other infinities.",
+    "author": "John Green",
+    "book": "The Fault in Our Stars",
+    "year": "2012",
+    "about": "Two teenagers who meet at a cancer support group fall in love and chase down the author of their favourite novel, in a story that is funny and devastating in equal measure.",
+    "isbn13": "9780142424179"
+  },
+  {
+    "id": "thomas-hate-u-give",
+    "text": "Sometimes you can do everything right and things will still go wrong. The key is to never stop doing right.",
+    "author": "Angie Thomas",
+    "book": "The Hate U Give",
+    "year": "2017",
+    "about": "Sixteen-year-old Starr witnesses the police shooting of her unarmed childhood friend and has to decide whether to speak up.",
+    "isbn13": "9780062498533"
+  },
+  {
+    "id": "honeyman-eleanor-oliphant",
+    "text": "In principle and reality, libraries are life-enhancing palaces of wonder.",
+    "author": "Gail Honeyman",
+    "book": "Eleanor Oliphant Is Completely Fine",
+    "year": "2017",
+    "about": "Socially awkward and fiercely routine, Eleanor's carefully ordered life in Glasgow begins to change after an unexpected act of kindness.",
+    "isbn13": "9780735220690"
+  },
+  {
+    "id": "king-strength-to-love",
+    "text": "Darkness cannot drive out darkness; only light can do that.",
+    "author": "Martin Luther King Jr.",
+    "book": "Strength to Love",
+    "year": "1963",
+    "about": "A collection of King's sermons on love, faith and nonviolence, written in the thick of the civil rights movement.",
+    "isbn13": "9780800697402"
+  },
+  {
+    "id": "standalone-seneca-postponing",
+    "text": "While we are postponing, life speeds by.",
+    "author": "Seneca",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "sinek-leaders-eat-last",
+    "text": "Let us all be the leaders we wish we had.",
+    "author": "Simon Sinek",
+    "book": "Leaders Eat Last",
+    "year": "2014",
+    "about": "Sinek's call to lead by looking after people first.",
+    "isbn13": "9781591848011"
+  },
+  {
+    "id": "brown-dare-to-lead",
+    "text": "Clear is kind. Unclear is unkind.",
+    "author": "Brené Brown",
+    "book": "Dare to Lead",
+    "year": "2018",
+    "about": "Brown turns her research on courage and vulnerability into practical lessons for brave, wholehearted leadership.",
+    "isbn13": "9780399592522"
+  },
+  {
+    "id": "miller-song-of-achilles",
+    "text": "He is half of my soul, as the poets say.",
+    "author": "Madeline Miller",
+    "book": "The Song of Achilles",
+    "year": "2011",
+    "about": "Miller retells the Iliad through Patroclus, tracing his love for Achilles from boyhood exile to the walls of Troy.",
+    "isbn13": "9780062060624"
+  },
+  {
+    "id": "tolkien-hobbit",
+    "text": "There is more in you of good than you know, child of the kindly West.",
+    "author": "J.R.R. Tolkien",
+    "book": "The Hobbit",
+    "year": "1937",
+    "about": "Comfort-loving Bilbo Baggins is swept off on a quest with thirteen dwarves to reclaim their mountain home from a dragon, and finds courage he never knew he had.",
+    "isbn13": "9780547928227"
+  },
+  {
+    "id": "taleb-antifragile",
+    "text": "Wind extinguishes a candle and energizes fire.",
+    "author": "Nassim Nicholas Taleb",
+    "book": "Antifragile",
+    "year": "2012",
+    "about": "Taleb describes things that gain from disorder, and argues we should build lives and systems that grow stronger from shocks rather than merely surviving them.",
+    "isbn13": "9780812979688"
+  },
+  {
+    "id": "ravikant-almanack",
+    "text": "A calm mind, a fit body, and a house full of love. These things cannot be bought. They must be earned.",
+    "author": "Naval Ravikant",
+    "book": "The Almanack of Naval Ravikant",
+    "year": "2020",
+    "about": "A collection of the entrepreneur's thinking on building wealth and finding happiness, compiled from his essays, tweets and interviews by Eric Jorgenson.",
+    "isbn13": "9781544514215"
+  },
+  {
+    "id": "lee-mockingbird-point-of-view",
+    "text": "You never really understand a person until you consider things from his point of view.",
+    "author": "Harper Lee",
+    "book": "To Kill a Mockingbird",
+    "year": "1960",
+    "about": "Atticus Finch teaching Scout empathy early in the novel.",
+    "isbn13": "9780060935467"
+  },
+  {
+    "id": "standalone-kierkegaard-backwards",
+    "text": "Life can only be understood backwards; but it must be lived forwards.",
+    "author": "Søren Kierkegaard",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "albom-five-people",
+    "text": "All endings are also beginnings. We just don't know it at the time.",
+    "author": "Mitch Albom",
+    "book": "The Five People You Meet in Heaven",
+    "year": "2003",
+    "about": "An elderly maintenance man dies saving a girl at an amusement park and meets five people in the afterlife who explain the meaning of his life.",
+    "isbn13": "9781401308582"
+  },
+  {
+    "id": "pratchett-going-postal",
+    "text": "Do you not know that a man is not dead while his name is still spoken?",
+    "author": "Terry Pratchett",
+    "book": "Going Postal",
+    "year": "2004",
+    "about": "Conman Moist von Lipwig is spared the noose on condition that he revives Ankh-Morpork's derelict Post Office, in a sharp, funny Discworld novel.",
+    "isbn13": "9780062334978"
+  },
+  {
+    "id": "steinbeck-eden-good",
+    "text": "And now that you don't have to be perfect, you can be good.",
+    "author": "John Steinbeck",
+    "book": "East of Eden",
+    "year": "1952",
+    "about": "Lee's release of Adam from impossible standards, in Steinbeck's family saga.",
+    "isbn13": "9780142004234"
+  },
+  {
+    "id": "gilbert-big-magic",
+    "text": "Done is better than good.",
+    "author": "Elizabeth Gilbert",
+    "book": "Big Magic",
+    "year": "2015",
+    "about": "Gilbert encourages readers to live creatively without being ruled by fear, perfectionism or the need for success.",
+    "isbn13": "9781594634727"
+  },
+  {
+    "id": "goldman-princess-bride-pain",
+    "text": "Life is pain, Highness. Anyone who says differently is selling something.",
+    "author": "William Goldman",
+    "book": "The Princess Bride",
+    "year": "1973",
+    "about": "The Man in Black's blunt wisdom, from Goldman's beloved adventure romance.",
+    "isbn13": "9780156035156"
+  },
+  {
+    "id": "white-charlottes-web",
+    "text": "It is not often that someone comes along who is a true friend and a good writer. Charlotte was both.",
+    "author": "E. B. White",
+    "book": "Charlotte's Web",
+    "year": "1952",
+    "about": "A clever barn spider named Charlotte sets out to save her friend Wilbur the pig from slaughter by spinning words into her web.",
+    "isbn13": "9780064400558"
+  },
+  {
+    "id": "maas-court-of-mist-and-fury",
+    "text": "To the stars who listen—and the dreams that are answered.",
+    "author": "Sarah J. Maas",
+    "book": "A Court of Mist and Fury",
+    "year": "2016",
+    "about": "Back from the dead and haunted by what she survived, Feyre discovers a darker, freer court and a love that changes everything she thought she knew.",
+    "isbn13": "9781635575583"
+  },
+  {
+    "id": "standalone-toni-morrison-write-it",
+    "text": "If there's a book that you want to read, but it hasn't been written yet, then you must write it.",
+    "author": "Toni Morrison",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "martin-dance-with-dragons",
+    "text": "A reader lives a thousand lives before he dies... The man who never reads lives only one.",
+    "author": "George R. R. Martin",
+    "book": "A Dance with Dragons",
+    "year": "2011",
+    "about": "The fifth A Song of Ice and Fire novel follows Daenerys, Jon Snow and Tyrion as the struggle for the Iron Throne spreads across two continents.",
+    "isbn13": "9780553582017"
+  },
+  {
+    "id": "orwell-animal-farm-equal",
+    "text": "All animals are equal, but some animals are more equal than others.",
+    "author": "George Orwell",
+    "book": "Animal Farm",
+    "year": "1945",
+    "about": "The rewritten commandment that sums up Orwell's fable of a revolution betrayed.",
+    "isbn13": "9780451526342"
+  },
+  {
+    "id": "dillard-writing-life",
+    "text": "How we spend our days is, of course, how we spend our lives.",
+    "author": "Annie Dillard",
+    "book": "The Writing Life",
+    "year": "1989",
+    "about": "In short, vivid essays, Dillard describes the strange, solitary labour of writing a book and the devotion it demands.",
+    "isbn13": "9780060919887"
+  },
+  {
+    "id": "zevin-aj-fikry",
+    "text": "No Man Is an Island; Every Book Is a World.",
+    "author": "Gabrielle Zevin",
+    "book": "The Storied Life of A.J. Fikry",
+    "year": "2014",
+    "about": "A grieving, prickly bookshop owner on a small island finds his life transformed when a toddler is left in his shop.",
+    "isbn13": "9781616203214"
+  },
+  {
+    "id": "jahren-lab-girl-love",
+    "text": "Love and learning are similar in that they can never be wasted.",
+    "author": "Hope Jahren",
+    "book": "Lab Girl",
+    "year": "2016",
+    "about": "From the geobiologist's memoir of trees, science and friendship.",
+    "isbn13": "9781101873724"
+  },
+  {
+    "id": "catmull-creativity-inc",
+    "text": "Only when we admit what we don't know can we ever hope to learn it.",
+    "author": "Ed Catmull",
+    "book": "Creativity, Inc.",
+    "year": "2014",
+    "about": "Pixar's co-founder shares how the studio built a culture of creativity, candour and learning from failure.",
+    "isbn13": "9780812993011"
+  },
+  {
+    "id": "shetty-think-like-a-monk",
+    "text": "Your passion is for you. Your purpose is for others.",
+    "author": "Jay Shetty",
+    "book": "Think Like a Monk",
+    "year": "2020",
+    "about": "Former monk Jay Shetty turns the lessons he learned in an ashram into practical steps for a calmer, more purposeful everyday life.",
+    "isbn13": "9781982134488"
+  },
+  {
+    "id": "standalone-muhammad-ali-service",
+    "text": "Service to others is the rent you pay for your room here on Earth.",
+    "author": "Muhammad Ali",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "martin-game-of-thrones",
+    "text": "Can a man still be brave if he's afraid? That is the only time a man can be brave.",
+    "author": "George R. R. Martin",
+    "book": "A Game of Thrones",
+    "year": "1996",
+    "about": "Noble families scheme and fight for the Iron Throne while an ancient threat gathers beyond the Wall, in the first book of A Song of Ice and Fire.",
+    "isbn13": "9780553593716"
+  },
+  {
+    "id": "robbins-let-them",
+    "text": "The more you let other people live their lives, the better your life gets.",
+    "author": "Mel Robbins",
+    "book": "The Let Them Theory",
+    "year": "2024",
+    "about": "Robbins explains how two words, Let Them, can free you from trying to control other people and help you focus on what you can change.",
+    "isbn13": "9781401971366"
+  },
+  {
+    "id": "yousafzai-i-am-malala",
+    "text": "When the whole world is silent, even one voice becomes powerful.",
+    "author": "Malala Yousafzai",
+    "book": "I Am Malala",
+    "year": "2013",
+    "about": "The youngest Nobel Peace Prize laureate tells the story of her campaign for girls' education in Pakistan and her recovery after being shot by the Taliban.",
+    "isbn13": "9780316322423"
+  },
+  {
+    "id": "burnett-secret-garden-world",
+    "text": "If you look the right way, you can see that the whole world is a garden.",
+    "author": "Frances Hodgson Burnett",
+    "book": "The Secret Garden",
+    "year": "1911",
+    "about": "From Burnett's classic about a neglected garden and the children it heals.",
+    "isbn13": "9780064401883"
+  },
+  {
+    "id": "cain-quiet-solitude",
+    "text": "Solitude can be a catalyst to innovation.",
+    "author": "Susan Cain",
+    "book": "Quiet",
+    "year": "2012",
+    "about": "Cain shows how Western culture undervalues introverts, and what we lose when we overlook the strengths of quiet people.",
+    "isbn13": "9780307352156"
+  },
+  {
+    "id": "pressfield-war-of-art-work",
+    "text": "The most important thing about art is to work. Nothing else matters except sitting down every day and trying.",
+    "author": "Steven Pressfield",
+    "book": "The War of Art",
+    "year": "2002",
+    "about": "Pressfield names the inner force that stops us from creating—Resistance—and lays out how to beat it by turning professional.",
+    "isbn13": "9781936891023"
+  },
+  {
+    "id": "reid-evelyn-hugo",
+    "text": "Never let anyone make you feel ordinary.",
+    "author": "Taylor Jenkins Reid",
+    "book": "The Seven Husbands of Evelyn Hugo",
+    "year": "2017",
+    "about": "A reclusive Hollywood icon finally tells the truth about her glamorous, scandalous life and her seven marriages to an unknown young journalist, who soon learns why she was chosen.",
+    "isbn13": "9781501161933"
+  },
+  {
+    "id": "standalone-jane-goodall-difference",
+    "text": "What you do makes a difference, and you have to decide what kind of difference you want to make.",
+    "author": "Jane Goodall",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "kishimi-courage-disliked",
+    "text": "We do not lack ability. We just lack courage.",
+    "author": "Ichiro Kishimi & Fumitake Koga",
+    "book": "The Courage to Be Disliked",
+    "year": "2013",
+    "about": "A dialogue on Adlerian psychology that became a global bestseller.",
+    "isbn13": "9781501197277"
+  },
+  {
+    "id": "doerr-all-the-light",
+    "text": "Open your eyes and see what you can with them before they close forever.",
+    "author": "Anthony Doerr",
+    "book": "All the Light We Cannot See",
+    "year": "2014",
+    "about": "A blind French girl and a German orphan with a gift for radios move towards each other across the Second World War, in this Pulitzer Prize-winning novel.",
+    "isbn13": "9781501173219"
+  },
+  {
+    "id": "king-on-writing-salt",
+    "text": "Talent is cheaper than table salt.",
+    "author": "Stephen King",
+    "book": "On Writing",
+    "year": "2000",
+    "about": "Part memoir, part masterclass, King's book traces how he became a writer and offers blunt, practical advice on the craft.",
+    "isbn13": "9781982159375"
+  },
+  {
+    "id": "obama-promised-land-try",
+    "text": "Whatever you do won't be enough, I heard their voices say. Try anyway.",
+    "author": "Barack Obama",
+    "book": "A Promised Land",
+    "year": "2020",
+    "about": "From the first volume of Obama's presidential memoirs.",
+    "isbn13": "9781524763169"
+  },
+  {
+    "id": "noah-born-crime-dream",
+    "text": "We tell people to follow their dreams, but you can only dream of what you can imagine.",
+    "author": "Trevor Noah",
+    "book": "Born a Crime",
+    "year": "2016",
+    "about": "From Noah's memoir of growing up in apartheid-era South Africa.",
+    "isbn13": "9780399588198"
+  },
+  {
+    "id": "davis-finding-me-joy",
+    "text": "Everything had been hard for me. I mastered hard. Now, I wanted joy.",
+    "author": "Viola Davis",
+    "book": "Finding Me",
+    "year": "2022",
+    "about": "From the actor's Grammy-winning memoir.",
+    "isbn13": "9780063037328"
+  },
+  {
+    "id": "cain-quiet",
+    "text": "Everyone shines, given the right lighting.",
+    "author": "Susan Cain",
+    "book": "Quiet",
+    "year": "2012",
+    "about": "Cain shows how Western culture undervalues introverts, and what we lose when we overlook the strengths of quiet people.",
+    "isbn13": "9780307352156"
+  },
+  {
+    "id": "standalone-john-muir-mountains",
+    "text": "The mountains are calling and I must go.",
+    "author": "John Muir",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "haig-midnight-library",
+    "text": "You don't have to understand life. You just have to live it.",
+    "author": "Matt Haig",
+    "book": "The Midnight Library",
+    "year": "2020",
+    "about": "Between life and death, Nora Seed finds a library where every book holds a version of the life she might have lived, and sets out to discover which one is worth choosing.",
+    "isbn13": "9780525559474"
+  },
+  {
+    "id": "weir-martian-help",
+    "text": "Every human being has a basic instinct: to help each other out.",
+    "author": "Andy Weir",
+    "book": "The Martian",
+    "year": "2011",
+    "about": "Mark Watney reflecting on why the whole world worked to bring him home.",
+    "isbn13": "9780553418026"
+  },
+  {
+    "id": "sinek-start-with-why",
+    "text": "People don't buy what you do; they buy why you do it.",
+    "author": "Simon Sinek",
+    "book": "Start with Why",
+    "year": "2009",
+    "about": "Sinek argues that the leaders and companies that inspire loyalty begin with a clear sense of purpose, not with what they sell.",
+    "isbn13": "9781591846444"
+  },
+  {
+    "id": "ng-little-fires-everywhere",
+    "text": "Sometimes you need to scorch everything to the ground, and start over.",
+    "author": "Celeste Ng",
+    "book": "Little Fires Everywhere",
+    "year": "2017",
+    "about": "An itinerant artist and her daughter move into a picture-perfect Ohio suburb and unsettle the family next door, until a custody battle splits the town.",
+    "isbn13": "9780735224315"
+  },
+  {
+    "id": "sanderson-oathbringer",
+    "text": "Sometimes a hypocrite is nothing more than a man in the process of changing.",
+    "author": "Brandon Sanderson",
+    "book": "Oathbringer",
+    "year": "2017",
+    "about": "The third Stormlight Archive novel confronts Dalinar Kholin with the darkest parts of his past as the world faces an approaching war.",
+    "isbn13": "9780765326379"
+  },
+  {
+    "id": "burkeman-four-thousand-weeks",
+    "text": "The average human lifespan is absurdly, terrifyingly, insultingly short.",
+    "author": "Oliver Burkeman",
+    "book": "Four Thousand Weeks",
+    "year": "2021",
+    "about": "Burkeman rejects the fantasy of getting everything done and makes the case for embracing our limits and spending our roughly four thousand weeks on what matters.",
+    "isbn13": "9780374159122"
+  },
+  {
+    "id": "gyasi-homegoing-power",
+    "text": "We believe the one who has the power. He is the one who gets to write the story.",
+    "author": "Yaa Gyasi",
+    "book": "Homegoing",
+    "year": "2016",
+    "about": "A history lesson about who tells the story, from Gyasi's novel spanning three centuries.",
+    "isbn13": "9781101971062"
+  },
+  {
+    "id": "standalone-neil-armstrong-small-step",
+    "text": "That's one small step for man, one giant leap for mankind.",
+    "author": "Neil Armstrong",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "moyes-me-before-you",
+    "text": "You only get one life. It's actually your duty to live it as fully as possible.",
+    "author": "Jojo Moyes",
+    "book": "Me Before You",
+    "year": "2012",
+    "about": "A small-town young woman takes a job caring for a wealthy man paralysed in an accident, and their relationship changes both of their lives.",
+    "isbn13": "9780143124542"
+  },
+  {
+    "id": "osman-thursday-murder-club",
+    "text": "People without a sense of humor will never forgive you for being funny.",
+    "author": "Richard Osman",
+    "book": "The Thursday Murder Club",
+    "year": "2020",
+    "about": "Four friends in a quiet retirement village meet weekly to investigate cold cases, until a real murder lands on their doorstep.",
+    "isbn13": "9781984880987"
+  },
+  {
+    "id": "kahneman-thinking-fast-slow",
+    "text": "Nothing in life is as important as you think it is when you are thinking about it.",
+    "author": "Daniel Kahneman",
+    "book": "Thinking, Fast and Slow",
+    "year": "2011",
+    "about": "The Nobel laureate explains the two systems that drive how we think, fast and intuitive versus slow and deliberate, and the biases that trip us up.",
+    "isbn13": "9780374533557"
+  },
+  {
+    "id": "harari-sapiens",
+    "text": "We did not domesticate wheat. It domesticated us.",
+    "author": "Yuval Noah Harari",
+    "book": "Sapiens",
+    "year": "2011",
+    "about": "Harari tells the story of humankind from the Stone Age to the present, asking how shared stories and myths let one species take over the planet.",
+    "isbn13": "9780062316110"
+  },
+  {
+    "id": "bryson-short-history",
+    "text": "If this book has a lesson, it is that we are awfully lucky to be here.",
+    "author": "Bill Bryson",
+    "book": "A Short History of Nearly Everything",
+    "year": "2003",
+    "about": "Bryson sets out to understand how the universe, Earth and life itself came to be, turning the history of science into a funny and accessible adventure.",
+    "isbn13": "9780767908184"
+  },
+  {
+    "id": "klune-cerulean-hate",
+    "text": "Hate is loud, but I think it's only because those who spew it are scared.",
+    "author": "TJ Klune",
+    "book": "The House in the Cerulean Sea",
+    "year": "2020",
+    "about": "From Klune's warm fantasy about found family.",
+    "isbn13": "9781250217288"
+  },
+  {
+    "id": "dweck-mindset",
+    "text": "Becoming is better than being.",
+    "author": "Carol S. Dweck",
+    "book": "Mindset",
+    "year": "2006",
+    "about": "Psychologist Carol Dweck explains how believing your abilities can grow, rather than being fixed, shapes success in school, work, sport and relationships.",
+    "isbn13": "9780345472328"
+  },
+  {
+    "id": "standalone-jk-rowling-rock-bottom",
+    "text": "Rock bottom became the solid foundation on which I rebuilt my life.",
+    "author": "J.K. Rowling",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "coelho-alchemist",
+    "text": "When you want something, all the universe conspires in helping you to achieve it.",
+    "author": "Paulo Coelho",
+    "book": "The Alchemist",
+    "year": "1988",
+    "about": "A shepherd boy from Andalusia travels to the Egyptian desert in search of treasure, learning to read omens and follow his own legend along the way.",
+    "isbn13": "9780062315007"
+  },
+  {
+    "id": "mcconaughey-greenlights",
+    "text": "Persist, pivot, or concede.",
+    "author": "Matthew McConaughey",
+    "book": "Greenlights",
+    "year": "2020",
+    "about": "The actor's unconventional memoir mixes stories, journal entries and life philosophy about catching the green lights and learning from the red ones.",
+    "isbn13": "9780593139134"
+  },
+  {
+    "id": "beckett-worstward-ho",
+    "text": "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.",
+    "author": "Samuel Beckett",
+    "book": "Worstward Ho",
+    "year": "1983",
+    "about": "One of Beckett's late prose works, a spare and strange meditation on the struggle to keep going and keep expressing.",
+    "isbn13": "9780802144461"
+  },
+  {
+    "id": "hannah-nightingale",
+    "text": "In love we find out who we want to be; in war we find out who we are.",
+    "author": "Kristin Hannah",
+    "book": "The Nightingale",
+    "year": "2015",
+    "about": "Two sisters in occupied France take very different paths to survival and resistance during the Second World War.",
+    "isbn13": "9781250080400"
+  },
+  {
+    "id": "yarros-fourth-wing",
+    "text": "Lies are comforting. Truth is painful.",
+    "author": "Rebecca Yarros",
+    "book": "Fourth Wing",
+    "year": "2023",
+    "about": "Frail but determined, Violet Sorrengail is forced into a brutal war college for dragon riders, where the only way out is to graduate or die.",
+    "isbn13": "9781649374042"
+  },
+  {
+    "id": "tartt-secret-history",
+    "text": "Beauty is terror.",
+    "author": "Donna Tartt",
+    "book": "The Secret History",
+    "year": "1992",
+    "about": "A student joins an elite circle of classics scholars at a Vermont college, and narrates how their obsession with beauty and the ancient world led them to murder.",
+    "isbn13": "9781400031702"
+  },
+  {
+    "id": "gaiman-ocean-end-of-lane",
+    "text": "Grown-ups don't look like grown-ups on the inside either.",
+    "author": "Neil Gaiman",
+    "book": "The Ocean at the End of the Lane",
+    "year": "2013",
+    "about": "A man returning to his childhood home remembers the girl down the lane and the ancient, terrifying thing they faced together when he was seven.",
+    "isbn13": "9780062255662"
+  },
+  {
+    "id": "standalone-rbg-fight",
+    "text": "Fight for the things that you care about, but do it in a way that will lead others to join you.",
+    "author": "Ruth Bader Ginsburg",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "grant-think-again",
+    "text": "We listen to views that make us feel good, instead of ideas that make us think hard.",
+    "author": "Adam Grant",
+    "book": "Think Again",
+    "year": "2021",
+    "about": "Organisational psychologist Adam Grant argues that the ability to rethink and unlearn is one of the most important skills in a fast-changing world.",
+    "isbn13": "9781984878106"
+  },
+  {
+    "id": "gladwell-outliers",
+    "text": "Practice isn't the thing you do once you're good. It's the thing you do that makes you good.",
+    "author": "Malcolm Gladwell",
+    "book": "Outliers",
+    "year": "2008",
+    "about": "Gladwell looks at what really lies behind extraordinary success, from hidden advantages and cultural legacies to the famous 10,000-hour rule.",
+    "isbn13": "9780316017930"
+  },
+  {
+    "id": "peterson-12-rules",
+    "text": "Compare yourself to who you were yesterday, not to who someone else is today.",
+    "author": "Jordan B. Peterson",
+    "book": "12 Rules for Life",
+    "year": "2018",
+    "about": "The psychologist sets out twelve principles for living a meaningful life, drawing on psychology, mythology and personal stories.",
+    "isbn13": "9780345816023"
+  },
+  {
+    "id": "montgomery-anne-new-day",
+    "text": "Isn't it nice to think that tomorrow is a new day with no mistakes in it yet?",
+    "author": "L.M. Montgomery",
+    "book": "Anne of Green Gables",
+    "year": "1908",
+    "about": "Anne Shirley's irrepressible optimism.",
+    "isbn13": "9780553213133"
+  },
+  {
+    "id": "brown-daring-greatly",
+    "text": "Vulnerability is the birthplace of love, belonging, joy, courage, empathy, and creativity.",
+    "author": "Brené Brown",
+    "book": "Daring Greatly",
+    "year": "2012",
+    "about": "Drawing on years of research into shame and courage, Brown argues that vulnerability is not weakness but the path to connection, creativity and wholehearted living.",
+    "isbn13": "9781592408412"
+  },
+  {
+    "id": "brown-red-rising-free",
+    "text": "I live for the dream that my children will be born free.",
+    "author": "Pierce Brown",
+    "book": "Red Rising",
+    "year": "2014",
+    "about": "Eo's dream, which drives Darrow's rebellion in the sci-fi series.",
+    "isbn13": "9780345539809"
+  },
+  {
+    "id": "clear-atomic-habits-systems",
+    "text": "You do not rise to the level of your goals. You fall to the level of your systems.",
+    "author": "James Clear",
+    "book": "Atomic Habits",
+    "year": "2018",
+    "about": "Clear explains how tiny, consistent changes add up to remarkable results, with a practical framework for building good habits and breaking bad ones.",
+    "isbn13": "9780735211292"
+  },
+  {
+    "id": "kleon-steal-like-an-artist",
+    "text": "Nothing is original.",
+    "author": "Austin Kleon",
+    "book": "Steal Like an Artist",
+    "year": "2012",
+    "about": "A short, illustrated manifesto for creativity that encourages readers to collect influences, remix them and make their own work.",
+    "isbn13": "9780761169253"
+  },
+  {
+    "id": "standalone-michelle-obama-go-high",
+    "text": "When they go low, we go high.",
+    "author": "Michelle Obama",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "zauner-crying-in-h-mart",
+    "text": "Food was how my mother expressed her love.",
+    "author": "Michelle Zauner",
+    "book": "Crying in H Mart",
+    "year": "2021",
+    "about": "The musician behind Japanese Breakfast writes about growing up Korean American, caring for her mother through cancer, and holding on to her through food.",
+    "isbn13": "9780525657743"
+  },
+  {
+    "id": "tolkien-fellowship-time",
+    "text": "All we have to decide is what to do with the time that is given us.",
+    "author": "J.R.R. Tolkien",
+    "book": "The Fellowship of the Ring",
+    "year": "1954",
+    "about": "Frodo Baggins inherits a ring of terrible power and sets out with eight companions to destroy it, in the first volume of The Lord of the Rings.",
+    "isbn13": "9780547928210"
+  },
+  {
+    "id": "card-enders-game-gate",
+    "text": "The enemy's gate is down.",
+    "author": "Orson Scott Card",
+    "book": "Ender's Game",
+    "year": "1985",
+    "about": "Ender's insight in the Battle Room: change your perspective and the problem changes.",
+    "isbn13": "9780812550702"
+  },
+  {
+    "id": "bardugo-six-of-crows",
+    "text": "No mourners. No funerals.",
+    "author": "Leigh Bardugo",
+    "book": "Six of Crows",
+    "year": "2015",
+    "about": "Criminal prodigy Kaz Brekker assembles six dangerous outcasts for an impossible heist on the most heavily guarded fortress in the world.",
+    "isbn13": "9781250076960"
+  },
+  {
+    "id": "carnegie-friends-interested",
+    "text": "You can make more friends in two months by becoming interested in other people than you can in two years by trying to get other people interested in you.",
+    "author": "Dale Carnegie",
+    "book": "How to Win Friends and Influence People",
+    "year": "1936",
+    "about": "The core idea of Carnegie's enduring guide to people skills.",
+    "isbn13": "9780671027032"
+  },
+  {
+    "id": "backman-man-called-ove",
+    "text": "Men are what they are because of what they do. Not what they say.",
+    "author": "Fredrik Backman",
+    "book": "A Man Called Ove",
+    "year": "2012",
+    "about": "A grumpy, rule-bound widower's plans are upended when a boisterous young family moves in next door, in a funny and moving story about grief and community.",
+    "isbn13": "9781476738024"
+  },
+  {
+    "id": "reid-daisy-jones-muse",
+    "text": "I am not a muse. I am the somebody.",
+    "author": "Taylor Jenkins Reid",
+    "book": "Daisy Jones & The Six",
+    "year": "2019",
+    "about": "Daisy refusing to be anyone's inspiration but her own, in Reid's 1970s rock novel.",
+    "isbn13": "9781524798628"
+  },
+  {
+    "id": "standalone-jfk-ask-not",
+    "text": "Ask not what your country can do for you—ask what you can do for your country.",
+    "author": "John F. Kennedy",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "coelho-alchemist-dream",
+    "text": "It's the possibility of having a dream come true that makes life interesting.",
+    "author": "Paulo Coelho",
+    "book": "The Alchemist",
+    "year": "1988",
+    "about": "A shepherd boy from Andalusia travels to the Egyptian desert in search of treasure, learning to read omens and follow his own legend along the way.",
+    "isbn13": "9780062315007"
+  },
+  {
+    "id": "chbosky-perks-infinite",
+    "text": "And in that moment, I swear we were infinite.",
+    "author": "Stephen Chbosky",
+    "book": "The Perks of Being a Wallflower",
+    "year": "1999",
+    "about": "Told through letters to an unnamed friend, shy freshman Charlie navigates friendship, first love and buried trauma as two seniors pull him into the wider world.",
+    "isbn13": "9781451696196"
+  },
+  {
+    "id": "hosseini-thousand-splendid-suns",
+    "text": "Like a compass needle that points north, a man's accusing finger always finds a woman.",
+    "author": "Khaled Hosseini",
+    "book": "A Thousand Splendid Suns",
+    "year": "2007",
+    "about": "Two women of different generations are thrown together in a forced marriage in Kabul and form an unbreakable bond through decades of war.",
+    "isbn13": "9781594483851"
+  },
+  {
+    "id": "chbosky-perks-love",
+    "text": "We accept the love we think we deserve.",
+    "author": "Stephen Chbosky",
+    "book": "The Perks of Being a Wallflower",
+    "year": "1999",
+    "about": "Told through letters to an unnamed friend, shy freshman Charlie navigates friendship, first love and buried trauma as two seniors pull him into the wider world.",
+    "isbn13": "9781451696196"
+  },
+  {
+    "id": "newport-deep-work",
+    "text": "Clarity about what matters provides clarity about what does not.",
+    "author": "Cal Newport",
+    "book": "Deep Work",
+    "year": "2016",
+    "about": "Newport makes the case that the ability to focus without distraction is becoming rare and valuable, and lays out rules for training it.",
+    "isbn13": "9781455586691"
+  },
+  {
+    "id": "brown-gifts-of-imperfection",
+    "text": "Owning our story can be hard but not nearly as difficult as spending our lives running from it.",
+    "author": "Brené Brown",
+    "book": "The Gifts of Imperfection",
+    "year": "2010",
+    "about": "Brown sets out ten guideposts for wholehearted living: letting go of who you think you should be and embracing who you are.",
+    "isbn13": "9781592858491"
+  },
+  {
+    "id": "manson-subtle-art",
+    "text": "Who you are is defined by what you're willing to struggle for.",
+    "author": "Mark Manson",
+    "book": "The Subtle Art of Not Giving a F*ck",
+    "year": "2016",
+    "about": "Manson argues that a good life comes not from relentless positivity but from choosing carefully which struggles and values are worth caring about.",
+    "isbn13": "9780062457714"
+  },
+  {
+    "id": "standalone-pankhurst-deeds",
+    "text": "Deeds, not words.",
+    "author": "Emmeline Pankhurst",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "covey-seven-habits",
+    "text": "Begin with the end in mind.",
+    "author": "Stephen R. Covey",
+    "book": "The 7 Habits of Highly Effective People",
+    "year": "1989",
+    "about": "Covey's classic sets out seven principles for personal and professional effectiveness, built on character rather than quick fixes.",
+    "isbn13": "9781982137274"
+  },
+  {
+    "id": "miller-circe-witches",
+    "text": "Witches are not so delicate.",
+    "author": "Madeline Miller",
+    "book": "Circe",
+    "year": "2018",
+    "about": "Circe's defiance, in Miller's retelling of the Odyssey's witch.",
+    "isbn13": "9780316556323"
+  },
+  {
+    "id": "holiday-ego-is-the-enemy",
+    "text": "Impressing people is utterly different from being truly impressive.",
+    "author": "Ryan Holiday",
+    "book": "Ego Is the Enemy",
+    "year": "2016",
+    "about": "Drawing on history and Stoic philosophy, Holiday shows how ego undermines us when we're aspiring, succeeding and failing.",
+    "isbn13": "9781591847816"
+  },
+  {
+    "id": "clear-atomic-habits-compound",
+    "text": "Habits are the compound interest of self-improvement.",
+    "author": "James Clear",
+    "book": "Atomic Habits",
+    "year": "2018",
+    "about": "Clear explains how tiny, consistent changes add up to remarkable results, with a practical framework for building good habits and breaking bad ones.",
+    "isbn13": "9780735211292"
+  },
+  {
+    "id": "obama-becoming-story",
+    "text": "Your story is what you have, what you will always have. It is something to own.",
+    "author": "Michelle Obama",
+    "book": "Becoming",
+    "year": "2018",
+    "about": "The former First Lady's memoir traces her journey from Chicago's South Side to the White House.",
+    "isbn13": "9781524763138"
+  },
+  {
+    "id": "cameron-artists-way",
+    "text": "Serious art is born from serious play.",
+    "author": "Julia Cameron",
+    "book": "The Artist's Way",
+    "year": "1992",
+    "about": "Cameron's twelve-week programme, built around daily morning pages and weekly artist dates, helps blocked creatives recover their confidence.",
+    "isbn13": "9780143129257"
+  },
+  {
+    "id": "bourdain-kitchen-amusement",
+    "text": "Your body is not a temple, it's an amusement park. Enjoy the ride.",
+    "author": "Anthony Bourdain",
+    "book": "Kitchen Confidential",
+    "year": "2000",
+    "about": "Bourdain's credo, from the memoir that made his name.",
+    "isbn13": "9780060899226"
+  },
+  {
+    "id": "standalone-douglass-struggle",
+    "text": "If there is no struggle, there is no progress.",
+    "author": "Frederick Douglass",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "gilbert-big-magic-practice",
+    "text": "It's a simple and generous rule of life that whatever you practice, you will improve at.",
+    "author": "Elizabeth Gilbert",
+    "book": "Big Magic",
+    "year": "2015",
+    "about": "Gilbert encourages readers to live creatively without being ruled by fear, perfectionism or the need for success.",
+    "isbn13": "9781594634727"
+  },
+  {
+    "id": "duckworth-grit",
+    "text": "Enthusiasm is common. Endurance is rare.",
+    "author": "Angela Duckworth",
+    "book": "Grit",
+    "year": "2016",
+    "about": "Psychologist Angela Duckworth argues that outstanding achievement comes less from talent than from a blend of passion and long-term perseverance.",
+    "isbn13": "9781501111105"
+  },
+  {
+    "id": "klune-cerulean-sea",
+    "text": "Change often starts with the smallest of whispers.",
+    "author": "TJ Klune",
+    "book": "The House in the Cerulean Sea",
+    "year": "2020",
+    "about": "A by-the-book caseworker is sent to inspect an island orphanage for magical children, and finds a family he never expected.",
+    "isbn13": "9781250217288"
+  },
+  {
+    "id": "palacio-wonder",
+    "text": "When given the choice between being right or being kind, choose kind.",
+    "author": "R. J. Palacio",
+    "book": "Wonder",
+    "year": "2012",
+    "about": "Auggie Pullman, born with a facial difference, starts mainstream school for the first time, and the people around him learn what kindness actually asks of them.",
+    "isbn13": "9780375869020"
+  },
+  {
+    "id": "king-shawshank",
+    "text": "It always comes down to just two choices. Get busy living or get busy dying.",
+    "author": "Stephen King",
+    "book": "Rita Hayworth and Shawshank Redemption",
+    "year": "1982",
+    "about": "Red tells the story of Andy Dufresne, a quiet banker serving life for a murder he didn't commit, who never lets Shawshank prison take his hope.",
+    "isbn13": "9781982155759"
+  },
+  {
+    "id": "miller-circe",
+    "text": "I thought: I cannot bear this world a moment longer. Then, child, make another.",
+    "author": "Madeline Miller",
+    "book": "Circe",
+    "year": "2018",
+    "about": "The witch of Greek myth tells her own story, from neglected daughter of a sun god to an exile who discovers her own formidable power.",
+    "isbn13": "9780316556323"
+  },
+  {
+    "id": "housel-psychology-of-money-ego",
+    "text": "Less ego, more wealth.",
+    "author": "Morgan Housel",
+    "book": "The Psychology of Money",
+    "year": "2020",
+    "about": "Through short stories about greed, luck and patience, Housel argues that doing well with money depends far more on behaviour than on intelligence.",
+    "isbn13": "9780857197689"
+  },
+  {
+    "id": "standalone-billie-jean-king-pressure",
+    "text": "Pressure is a privilege.",
+    "author": "Billie Jean King",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "milne-house-at-pooh-corner",
+    "text": "Piglet noticed that even though he had a Very Small Heart, it could hold a rather large amount of Gratitude.",
+    "author": "A. A. Milne",
+    "book": "The House at Pooh Corner",
+    "year": "1928",
+    "about": "Pooh, Piglet and their friends in the Hundred Acre Wood meet Tigger and share more gentle adventures, as Christopher Robin begins to grow up.",
+    "isbn13": "9780525444442"
+  },
+  {
+    "id": "henry-beach-read",
+    "text": "If you think the story has a sad ending, it's because it's not over yet.",
+    "author": "Emily Henry",
+    "book": "Beach Read",
+    "year": "2020",
+    "about": "A romance writer and a literary novelist with writer's block swap genres for a summer, and find that their rivalry is turning into something else.",
+    "isbn13": "9781984806734"
+  },
+  {
+    "id": "holiday-stillness-is-the-key",
+    "text": "It is difficult to think clearly in rooms filled with other people.",
+    "author": "Ryan Holiday",
+    "book": "Stillness Is the Key",
+    "year": "2019",
+    "about": "Holiday draws on Stoic and Buddhist thought to argue that slowing down and finding stillness is the key to clarity and success.",
+    "isbn13": "9780525538585"
+  },
+  {
+    "id": "mackesy-boy-mole-fox-horse",
+    "text": "'What is the bravest thing you've ever said?' asked the boy. 'Help,' said the horse.",
+    "author": "Charlie Mackesy",
+    "book": "The Boy, the Mole, the Fox and the Horse",
+    "year": "2019",
+    "about": "An illustrated fable of four unlikely friends and their conversations about kindness, courage and love.",
+    "isbn13": "9780062976581"
+  },
+  {
+    "id": "adams-hitchhikers-guide",
+    "text": "Don't Panic.",
+    "author": "Douglas Adams",
+    "book": "The Hitchhiker's Guide to the Galaxy",
+    "year": "1979",
+    "about": "Seconds before Earth is demolished for a hyperspace bypass, Arthur Dent is rescued by an alien friend and launched into a gloriously absurd tour of the universe.",
+    "isbn13": "9780345391803"
+  },
+  {
+    "id": "didion-magical-thinking-instant",
+    "text": "Life changes fast. Life changes in the instant.",
+    "author": "Joan Didion",
+    "book": "The Year of Magical Thinking",
+    "year": "2005",
+    "about": "The opening of Didion's memoir of the year after her husband's sudden death.",
+    "isbn13": "9781400078431"
+  },
+  {
+    "id": "noah-born-a-crime",
+    "text": "Language, even more than color, defines who you are to people.",
+    "author": "Trevor Noah",
+    "book": "Born a Crime",
+    "year": "2016",
+    "about": "The comedian recounts growing up mixed-race in apartheid and post-apartheid South Africa, and the fearless mother who shaped him.",
+    "isbn13": "9780399588198"
+  },
+  {
+    "id": "standalone-greta-thunberg-small",
+    "text": "No one is too small to make a difference.",
+    "author": "Greta Thunberg",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "rubin-creative-act",
+    "text": "Living life as an artist is a practice.",
+    "author": "Rick Rubin",
+    "book": "The Creative Act",
+    "year": "2023",
+    "about": "The legendary music producer distils decades of work with artists into short meditations on paying attention, creativity and living as a creative person.",
+    "isbn13": "9780593652886"
+  },
+  {
+    "id": "garmus-lessons-chemistry-courage",
+    "text": "Courage is the root of change.",
+    "author": "Bonnie Garmus",
+    "book": "Lessons in Chemistry",
+    "year": "2022",
+    "about": "Elizabeth Zott's advice to her TV audience, in Garmus's 1960s-set novel.",
+    "isbn13": "9780385547345"
+  },
+  {
+    "id": "schwab-addie-ideas",
+    "text": "Ideas are wilder than memories.",
+    "author": "V.E. Schwab",
+    "book": "The Invisible Life of Addie LaRue",
+    "year": "2020",
+    "about": "Addie, cursed to be forgotten, on the ideas she leaves behind.",
+    "isbn13": "9780765387561"
+  },
+  {
+    "id": "holiday-discipline-little",
+    "text": "Discipline means being disciplined in all things, especially little things.",
+    "author": "Ryan Holiday",
+    "book": "Discipline Is Destiny",
+    "year": "2022",
+    "about": "From Holiday's book on the Stoic virtue of self-control.",
+    "isbn13": "9780593191699"
+  },
+  {
+    "id": "lamott-bird-by-bird",
+    "text": "Almost all good writing begins with terrible first efforts.",
+    "author": "Anne Lamott",
+    "book": "Bird by Bird",
+    "year": "1994",
+    "about": "Warm, funny and honest, Lamott's guide to writing doubles as advice for living, built on taking things one small step at a time.",
+    "isbn13": "9780385480017"
+  },
+  {
+    "id": "king-on-writing-magic",
+    "text": "Books are a uniquely portable magic.",
+    "author": "Stephen King",
+    "book": "On Writing",
+    "year": "2000",
+    "about": "Part memoir, part masterclass, King's book traces how he became a writer and offers blunt, practical advice on the craft.",
+    "isbn13": "9781982159375"
+  },
+  {
+    "id": "clear-atomic-habits-daily",
+    "text": "Success is the product of daily habits—not once-in-a-lifetime transformations.",
+    "author": "James Clear",
+    "book": "Atomic Habits",
+    "year": "2018",
+    "about": "Clear explains how tiny, consistent changes add up to remarkable results, with a practical framework for building good habits and breaking bad ones.",
+    "isbn13": "9780735211292"
+  },
+  {
+    "id": "standalone-mandela-impossible",
+    "text": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "catmull-creativity-failure",
+    "text": "Failure isn't a necessary evil. In fact, it isn't evil at all.",
+    "author": "Ed Catmull",
+    "book": "Creativity, Inc.",
+    "year": "2014",
+    "about": "The Pixar co-founder on building a culture where mistakes are allowed.",
+    "isbn13": "9780812993011"
+  },
+  {
+    "id": "adichie-americanah",
+    "text": "He made her like herself.",
+    "author": "Chimamanda Ngozi Adichie",
+    "book": "Americanah",
+    "year": "2013",
+    "about": "Teenage sweethearts Ifemelu and Obinze leave Nigeria for America and Britain, and their paths diverge as they confront race, identity and belonging.",
+    "isbn13": "9780307455925"
+  },
+  {
+    "id": "solnit-field-guide-door",
+    "text": "Leave the door open for the unknown, the door into the dark.",
+    "author": "Rebecca Solnit",
+    "book": "A Field Guide to Getting Lost",
+    "year": "2005",
+    "about": "Solnit's essays on wandering, uncertainty and the uses of the unknown.",
+    "isbn13": "9780143037248"
+  },
+  {
+    "id": "sanderson-way-of-kings",
+    "text": "Journey before destination.",
+    "author": "Brandon Sanderson",
+    "book": "The Way of Kings",
+    "year": "2010",
+    "about": "The first book of the Stormlight Archive follows a slave, a scholar and a warlord across a storm-scoured world as an ancient order of knights begins to return.",
+    "isbn13": "9780765376671"
+  },
+  {
+    "id": "ness-monster-calls",
+    "text": "You do not write your life with words... You write it with actions.",
+    "author": "Patrick Ness",
+    "book": "A Monster Calls",
+    "year": "2011",
+    "about": "As his mother's illness worsens, thirteen-year-old Conor is visited by an ancient monster that comes walking at night to tell him stories, and to demand the truth.",
+    "isbn13": "9780763660659"
+  },
+  {
+    "id": "gaiman-coraline",
+    "text": "When you're scared but you still do it anyway, that's brave.",
+    "author": "Neil Gaiman",
+    "book": "Coraline",
+    "year": "2002",
+    "about": "Exploring her new home, Coraline finds a door to a world that seems better than her own, until she discovers what her button-eyed Other Mother really wants.",
+    "isbn13": "9780380807345"
+  },
+  {
+    "id": "duhigg-power-of-habit",
+    "text": "If you believe you can change - if you make it a habit - the change becomes real.",
+    "author": "Charles Duhigg",
+    "book": "The Power of Habit",
+    "year": "2012",
+    "about": "Drawing on neuroscience and case studies, Duhigg explains the habit loop and how individuals, companies and movements can change their routines.",
+    "isbn13": "9780812981605"
+  },
+  {
+    "id": "standalone-obama-yes-we-can",
+    "text": "Yes we can.",
+    "author": "Barack Obama",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "hoover-it-ends-with-us",
+    "text": "Cycles exist because they are excruciating to break.",
+    "author": "Colleen Hoover",
+    "book": "It Ends with Us",
+    "year": "2016",
+    "about": "Lily Bloom falls for a charming neurosurgeon, but as cracks appear in the relationship she has to decide whether to repeat her mother's story or end it.",
+    "isbn13": "9781501110368"
+  },
+  {
+    "id": "chambers-psalm-wild-built",
+    "text": "We don't have to fall into the same category to be of equal value.",
+    "author": "Becky Chambers",
+    "book": "A Psalm for the Wild-Built",
+    "year": "2021",
+    "about": "A tea monk searching for a purpose meets the first robot humans have seen in centuries, and the two set off on a gentle journey into the wild.",
+    "isbn13": "9781250236210"
+  },
+  {
+    "id": "herbert-dune",
+    "text": "I must not fear. Fear is the mind-killer.",
+    "author": "Frank Herbert",
+    "book": "Dune",
+    "year": "1965",
+    "about": "On the desert planet Arrakis, young Paul Atreides is caught up in a war over the most valuable substance in the universe, in science fiction's great epic of power, ecology and prophecy.",
+    "isbn13": "9780441172719"
+  },
+  {
+    "id": "hooks-all-about-love-justice",
+    "text": "There can be no love without justice.",
+    "author": "bell hooks",
+    "book": "All About Love",
+    "year": "2000",
+    "about": "From hooks's book redefining love as an ethic and a practice.",
+    "isbn13": "9780060959470"
+  },
+  {
+    "id": "rowling-chamber-of-secrets",
+    "text": "It is our choices, Harry, that show what we truly are, far more than our abilities.",
+    "author": "J.K. Rowling",
+    "book": "Harry Potter and the Chamber of Secrets",
+    "year": "1998",
+    "about": "In his second year at Hogwarts, Harry hears a voice in the walls as students are attacked by something that leaves them petrified, and an ancient chamber is opened again.",
+    "isbn13": "9780439064873"
+  },
+  {
+    "id": "owens-crawdads",
+    "text": "Time ensures children never know their parents young.",
+    "author": "Delia Owens",
+    "book": "Where the Crawdads Sing",
+    "year": "2018",
+    "about": "Abandoned as a child, Kya grows up alone in the North Carolina marshes, until she becomes the prime suspect in a local man's death.",
+    "isbn13": "9780735219090"
+  },
+  {
+    "id": "ishiguro-never-let-me-go-memories",
+    "text": "Memories, even your most precious ones, fade surprisingly quickly.",
+    "author": "Kazuo Ishiguro",
+    "book": "Never Let Me Go",
+    "year": "2005",
+    "about": "Kathy H. on memory, from Ishiguro's quietly devastating novel.",
+    "isbn13": "9781400078776"
+  },
+  {
+    "id": "standalone-mlk-time-right",
+    "text": "The time is always right to do what is right.",
+    "author": "Martin Luther King Jr.",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "kalanithi-when-breath",
+    "text": "Even if I'm dying, until I actually die, I am still living.",
+    "author": "Paul Kalanithi",
+    "book": "When Breath Becomes Air",
+    "year": "2016",
+    "about": "A young neurosurgeon diagnosed with terminal cancer reflects on what makes life meaningful, in a memoir finished just before his death.",
+    "isbn13": "9780812988406"
+  },
+  {
+    "id": "pressfield-war-of-art",
+    "text": "We must do our work for its own sake, not for fortune or attention or applause.",
+    "author": "Steven Pressfield",
+    "book": "The War of Art",
+    "year": "2002",
+    "about": "Pressfield names the inner force that stops us from creating—Resistance—and lays out how to beat it by turning professional.",
+    "isbn13": "9781936891023"
+  },
+  {
+    "id": "morgenstern-night-circus",
+    "text": "The circus arrives without warning.",
+    "author": "Erin Morgenstern",
+    "book": "The Night Circus",
+    "year": "2011",
+    "about": "Two young magicians are bound to a contest inside a black-and-white circus that opens only at night, and fall in love with the one person they're meant to defeat.",
+    "isbn13": "9780307744432"
+  },
+  {
+    "id": "hawking-brief-answers",
+    "text": "Remember to look up at the stars and not down at your feet.",
+    "author": "Stephen Hawking",
+    "book": "Brief Answers to the Big Questions",
+    "year": "2018",
+    "about": "Hawking's final book tackles the biggest questions facing humanity, from whether there is a God to whether we should colonise space.",
+    "isbn13": "9781984819192"
+  },
+  {
+    "id": "rowling-goblet-inferiors",
+    "text": "If you want to know what a man's like, take a good look at how he treats his inferiors, not his equals.",
+    "author": "J.K. Rowling",
+    "book": "Harry Potter and the Goblet of Fire",
+    "year": "2000",
+    "about": "Sirius Black on judging character, in the fourth Harry Potter book.",
+    "isbn13": "9780439139601"
+  },
+  {
+    "id": "ruiz-four-agreements",
+    "text": "Be impeccable with your word.",
+    "author": "Don Miguel Ruiz",
+    "book": "The Four Agreements",
+    "year": "1997",
+    "about": "Drawing on Toltec wisdom, Ruiz offers four simple principles for personal freedom: honest speech, not taking things personally, not assuming, and always doing your best.",
+    "isbn13": "9781878424310"
+  },
+  {
+    "id": "rothfuss-name-of-the-wind",
+    "text": "We understand how dangerous a mask can be. We all become what we pretend to be.",
+    "author": "Patrick Rothfuss",
+    "book": "The Name of the Wind",
+    "year": "2007",
+    "about": "Kvothe, now a quiet innkeeper, tells the true story of how he became the most notorious wizard his world has ever known.",
+    "isbn13": "9780756404741"
+  },
+  {
+    "id": "standalone-churchill-surrender",
+    "text": "We shall never surrender.",
+    "author": "Winston Churchill",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "zevin-tomorrow-x3",
+    "text": "If you're always aiming for perfection, you won't make anything at all.",
+    "author": "Gabrielle Zevin",
+    "book": "Tomorrow, and Tomorrow, and Tomorrow",
+    "year": "2022",
+    "about": "Two childhood friends become game-design partners, and the novel follows thirty years of creative triumphs, rivalries and love.",
+    "isbn13": "9780593466490"
+  },
+  {
+    "id": "kimmerer-braiding-sweetgrass",
+    "text": "The land knows you, even when you are lost.",
+    "author": "Robin Wall Kimmerer",
+    "book": "Braiding Sweetgrass",
+    "year": "2013",
+    "about": "A botanist and member of the Citizen Potawatomi Nation weaves Indigenous knowledge and plant science into essays on gratitude and reciprocity with the living world.",
+    "isbn13": "9781571313560"
+  },
+  {
+    "id": "krakauer-into-wild-shared",
+    "text": "Happiness only real when shared.",
+    "author": "Jon Krakauer",
+    "book": "Into the Wild",
+    "year": "1996",
+    "about": "Chris McCandless's note in the margin of a book, found after his death in Alaska.",
+    "isbn13": "9780385486804"
+  },
+  {
+    "id": "green-fault-in-our-stars-asleep",
+    "text": "I fell in love the way you fall asleep: slowly, and then all at once.",
+    "author": "John Green",
+    "book": "The Fault in Our Stars",
+    "year": "2012",
+    "about": "Two teenagers who meet at a cancer support group fall in love and chase down the author of their favourite novel, in a story that is funny and devastating in equal measure.",
+    "isbn13": "9780142424179"
+  },
+  {
+    "id": "rowling-deathly-hallows",
+    "text": "Words are, in my not-so-humble opinion, our most inexhaustible source of magic.",
+    "author": "J.K. Rowling",
+    "book": "Harry Potter and the Deathly Hallows",
+    "year": "2007",
+    "about": "Harry, Ron and Hermione leave school behind to hunt down the last fragments of Voldemort's soul, in the final book of the series.",
+    "isbn13": "9780545139700"
+  },
+  {
+    "id": "odell-how-to-do-nothing",
+    "text": "Nothing is harder to do than nothing.",
+    "author": "Jenny Odell",
+    "book": "How to Do Nothing",
+    "year": "2019",
+    "about": "Odell argues for reclaiming our attention from the attention economy and redirecting it towards our surroundings and communities.",
+    "isbn13": "9781612198552"
+  },
+  {
+    "id": "adams-hitchhikers-lunchtime",
+    "text": "Time is an illusion. Lunchtime doubly so.",
+    "author": "Douglas Adams",
+    "book": "The Hitchhiker's Guide to the Galaxy",
+    "year": "1979",
+    "about": "Seconds before Earth is demolished for a hyperspace bypass, Arthur Dent is rescued by an alien friend and launched into a gloriously absurd tour of the universe.",
+    "isbn13": "9780345391803"
+  },
+  {
+    "id": "standalone-fdr-fear",
+    "text": "The only thing we have to fear is fear itself.",
+    "author": "Franklin D. Roosevelt",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "schwab-addie-larue",
+    "text": "There is a defiance in being a dreamer.",
+    "author": "V.E. Schwab",
+    "book": "The Invisible Life of Addie LaRue",
+    "year": "2020",
+    "about": "In 1714 a young woman trades her soul for immortality, but is cursed to be forgotten by everyone she meets, until three hundred years later someone remembers her.",
+    "isbn13": "9780765387561"
+  },
+  {
+    "id": "mandel-station-eleven-survival",
+    "text": "Survival is insufficient.",
+    "author": "Emily St. John Mandel",
+    "book": "Station Eleven",
+    "year": "2014",
+    "about": "The motto painted on the Traveling Symphony's caravan, borrowed from Star Trek.",
+    "isbn13": "9780804172448"
+  },
+  {
+    "id": "collins-hunger-games-odds",
+    "text": "May the odds be ever in your favor.",
+    "author": "Suzanne Collins",
+    "book": "The Hunger Games",
+    "year": "2008",
+    "about": "The Capitol's chilling greeting to the Tributes.",
+    "isbn13": "9780439023528"
+  },
+  {
+    "id": "sagan-pale-blue-dot",
+    "text": "Look again at that dot. That's here. That's home. That's us.",
+    "author": "Carl Sagan",
+    "book": "Pale Blue Dot",
+    "year": "1994",
+    "about": "Inspired by a photograph of Earth taken by Voyager 1, Sagan reflects on humanity's place in the cosmos and our future in space.",
+    "isbn13": "9780345376596"
+  },
+  {
+    "id": "atwood-handmaids-tale",
+    "text": "Nolite te bastardes carborundorum.",
+    "author": "Margaret Atwood",
+    "book": "The Handmaid's Tale",
+    "year": "1985",
+    "about": "In the theocracy of Gilead, Offred is forced to bear children for the ruling class, and holds on to memory and small defiance to survive.",
+    "isbn13": "9780385490818"
+  },
+  {
+    "id": "lee-pachinko-history",
+    "text": "History has failed us, but no matter.",
+    "author": "Min Jin Lee",
+    "book": "Pachinko",
+    "year": "2017",
+    "about": "The famous opening line of Lee's saga of a Korean family in Japan.",
+    "isbn13": "9781455563920"
+  },
+  {
+    "id": "pollan-defense-food",
+    "text": "Eat food. Not too much. Mostly plants.",
+    "author": "Michael Pollan",
+    "book": "In Defense of Food",
+    "year": "2008",
+    "about": "Pollan's seven-word answer to the question of what to eat.",
+    "isbn13": "9780143114963"
+  },
+  {
+    "id": "standalone-milk-hope",
+    "text": "You gotta give 'em hope.",
+    "author": "Harvey Milk",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "kleon-show-work-genius",
+    "text": "You don't have to be a genius.",
+    "author": "Austin Kleon",
+    "book": "Show Your Work!",
+    "year": "2014",
+    "about": "The first rule of Kleon's guide to sharing creative work.",
+    "isbn13": "9780761178972"
+  },
+  {
+    "id": "harari-sapiens-monkey",
+    "text": "You could never convince a monkey to give you a banana by promising him limitless bananas after death in monkey heaven.",
+    "author": "Yuval Noah Harari",
+    "book": "Sapiens",
+    "year": "2011",
+    "about": "Harari on the uniquely human power of shared stories.",
+    "isbn13": "9780062316110"
+  },
+  {
+    "id": "zusak-book-thief-haunted",
+    "text": "I am haunted by humans.",
+    "author": "Markus Zusak",
+    "book": "The Book Thief",
+    "year": "2005",
+    "about": "Narrated by Death, the story of Liesel Meminger, a girl in Nazi Germany who steals books and shares them with her neighbours and the Jewish man hidden in her basement.",
+    "isbn13": "9780375842207"
+  },
+  {
+    "id": "weir-hail-mary-amaze",
+    "text": "Amaze! Amaze! Amaze!",
+    "author": "Andy Weir",
+    "book": "Project Hail Mary",
+    "year": "2021",
+    "about": "Rocky's catchphrase, from Weir's story of an unlikely interstellar friendship.",
+    "isbn13": "9780593135204"
+  },
+  {
+    "id": "harari-21-lessons",
+    "text": "In a world deluged by irrelevant information, clarity is power.",
+    "author": "Yuval Noah Harari",
+    "book": "21 Lessons for the 21st Century",
+    "year": "2018",
+    "about": "Harari turns from humanity's past to its present, examining how technology, politics and information overload are reshaping our lives.",
+    "isbn13": "9780525512196"
+  },
+  {
+    "id": "gawande-being-mortal",
+    "text": "Our ultimate goal, after all, is not a good death but a good life to the very end.",
+    "author": "Atul Gawande",
+    "book": "Being Mortal",
+    "year": "2014",
+    "about": "A surgeon examines how modern medicine handles ageing and dying, and argues that what matters most at the end is a life worth living.",
+    "isbn13": "9781250076229"
+  },
+  {
+    "id": "sanderson-words-of-radiance",
+    "text": "The purpose of a storyteller is not to tell you how to think, but to give you questions to think upon.",
+    "author": "Brandon Sanderson",
+    "book": "Words of Radiance",
+    "year": "2014",
+    "about": "The second Stormlight Archive novel follows Shallan and Kaladin as they uncover ancient powers and an approaching catastrophe.",
+    "isbn13": "9780765365286"
+  },
+  {
+    "id": "standalone-sam-and-mac-alright",
+    "text": "It will be alright in the end. If it's not alright, it's not the end.",
+    "author": "Sam and Mac",
+    "book": "",
+    "year": "",
+    "about": "",
+    "isbn13": null
+  },
+  {
+    "id": "tolle-power-of-now",
+    "text": "Realize deeply that the present moment is all you ever have.",
+    "author": "Eckhart Tolle",
+    "book": "The Power of Now",
+    "year": "1997",
+    "about": "Tolle's spiritual guide argues that most suffering comes from living in the past and future, and shows how to find peace by being fully present.",
+    "isbn13": "9781577314806"
   }
 ]

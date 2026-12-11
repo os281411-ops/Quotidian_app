@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import StoreKit
 
 struct TodayView: View {
     @EnvironmentObject private var library: LibraryStore
@@ -9,6 +10,7 @@ struct TodayView: View {
     @EnvironmentObject private var router: AppRouter
     @EnvironmentObject private var notifications: NotificationManager
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.requestReview) private var requestReview
 
     @State private var quote: Quote?
     @State private var showAbout = false
@@ -110,6 +112,14 @@ struct TodayView: View {
                     milestoneLabel: StreakMilestone.label(for: streak.currentStreak)
                 ) {
                     streak.dismissCelebration()
+                    // A week-plus streak is a happy moment: ask for a rating
+                    // just after the celebration closes.
+                    if ReviewPrompter.shouldAsk(streak: streak.currentStreak) {
+                        ReviewPrompter.recordAsk()
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.6) {
+                            requestReview()
+                        }
+                    }
                 }
             }
         }
